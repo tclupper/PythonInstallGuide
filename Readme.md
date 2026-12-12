@@ -1,6 +1,6 @@
 # Installation instructions for a Python environment on a Microsoft Windows-based computer
 
-## Rev 12/10/2026 
+## Rev 12/12/2026 
 <br>
 
 ### NOTE: The official URL for this guide is:  https://github.com/tclupper/PythonInstallGuide 
@@ -15,7 +15,7 @@ You will need the following 4 software titles. I recommend installing them in th
 3) [Miniforge3 (ver 26.9.4-2)](Miniforge.md)  (Stripped down version of Anaconda)
 4) [VScode (ver 1.150.0)](VScode.md)  (This is the development IDE that I use)
 
-NOTE: Jupyter notebooks are best edited using JupyterLab (installed via the Miniforge distribution).  However, with the proper extensions installed, you can use VScode to edit Jupyter notebooks, Latex documents, CSS/HTML/Flask apps, as well as Python programs that use tkinter UI.
+NOTE: However, with the proper extensions installed, you can use VScode to edit Jupyter notebooks, Latex documents, CSS/HTML/Flask apps, as well as Python programs that use tkinter UI.
 
 ## Just as an FYI, Here is a list of other free software that I recommend
 * For Visual Basic and C# applications, I use [Visual Studio Community 2026 (ver 18.13.0)](https://visualstudio.microsoft.com/vs/community)
@@ -43,7 +43,7 @@ NOTE: Jupyter notebooks are best edited using JupyterLab (installed via the Mini
 * 2D mechanical drawing
     * [LibreCAD (ver 2.2.1.6)](https://github.com/LibreCAD/LibreCAD/releases)
 * 3D mechanical drawing and modeling
-    * [OpenSCAD (ver 2026.11-RC1) ... Freaking Yea!](https://openscad.org/downloads.html)
+    * [OpenSCAD (ver 2026.11-RC1)](https://openscad.org/downloads.html)
     * [FreeCAD (ver 26.3.0)](https://www.freecad.org)
 * 3D printing utilities
     * [PrusaSlicer (ver 2.9.8)](https://www.prusa3d.com/prusaslicer)
@@ -54,7 +54,7 @@ NOTE: Jupyter notebooks are best edited using JupyterLab (installed via the Mini
     * [Arduino IDE (ver 2.3.11)](https://www.arduino.cc/en/software) ~IDE for Arduino control boards
     * [Putty (ver 0.85)](https://putty.software/) ~Communication tool
     * [EZNEC Pro/2+ (ver 7.0.4)](https://www.eznec.com/) ~Wire antenna simulation. Final version.
-    * [Chirp-next (ver 20261204)](https://chirp.danplanet.com/projects/chirp/wiki/Download) ~HAM radio programming software
+    * [Chirp-next (ver 20261211)](https://chirp.danplanet.com/projects/chirp/wiki/Download) ~HAM radio programming software
     * [AADE filter design (ver 4.5)](http://www.ke5fx.com/aadeflt.htm) ~Lumped element filter design. Final version.
     * [METAS VNA tools (ver 3.0.3)](https://www.metas.admin.ch/en/vnatools)~Nice set of S-parameter display and calibration uncertainty tools if you use a vector network analyzer
 * Utilities
