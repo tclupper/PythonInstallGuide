@@ -1,6 +1,6 @@
 # Installation instructions for a Python environment on a Microsoft Windows-based computer
 
-## Rev 12/12/2026 
+## Rev 12/15/2026 
 <br>
 
 ### NOTE: The official URL for this guide is:  https://github.com/tclupper/PythonInstallGuide 
@@ -13,12 +13,13 @@ You will need the following 4 software titles. I recommend installing them in th
 1) [Notepad++ (ver 8.9.9.1)](NotepadPlusPlus.md) (This is the text editor that I use)
 2) [Git (ver 2.56.1)](Git.md)  (This is used for version control of text based files, i.e. source code, jupyter notebooks, static files, etc.)
 3) [Miniforge3 (ver 26.9.4-2)](Miniforge.md)  (Stripped down version of Anaconda)
-4) [VScode (ver 1.150.0)](VScode.md)  (This is the development IDE that I use)
+4) [VScode (ver 1.151
+.0)](VScode.md)  (This is the development IDE that I use)
 
 NOTE: However, with the proper extensions installed, you can use VScode to edit Jupyter notebooks, Latex documents, CSS/HTML/Flask apps, as well as Python programs that use tkinter UI.
 
 ## Just as an FYI, Here is a list of other free software that I recommend
-* For Visual Basic and C# applications, I use [Visual Studio Community 2026 (ver 18.13.0)](https://visualstudio.microsoft.com/vs/community)
+* For Visual Basic and C# applications, I use [Visual Studio Community 2026 (ver 18.13.1)](https://visualstudio.microsoft.com/vs/community)
 
 * Office suite
 
@@ -39,7 +40,7 @@ NOTE: However, with the proper extensions installed, you can use VScode to edit 
     * [OBS studio (ver 33.0.3)](https://obsproject.com)
 * Vector graphics viewing, creating and editing
     * [Inkscape (ver 1.4.4)](https://inkscape.org)
-    * [DrawIO Desktop (ver 32.8.0)](https://github.com/jgraph/drawio-desktop/releases)
+    * [DrawIO Desktop (ver 32.8.8)](https://github.com/jgraph/drawio-desktop/releases)
 * 2D mechanical drawing
     * [LibreCAD (ver 2.2.1.6)](https://github.com/LibreCAD/LibreCAD/releases)
 * 3D mechanical drawing and modeling
@@ -49,7 +50,7 @@ NOTE: However, with the proper extensions installed, you can use VScode to edit 
     * [PrusaSlicer (ver 2.9.8)](https://www.prusa3d.com/prusaslicer)
     * [MeshLab (ver 2025.07)](https://www.meshlab.net/#download)
 * EE specific tools
-    * [KiCAD (ver 10.0.8)](https://kicad.org/download/windows/) ~Schematic capture and PCB layout
+    * [KiCAD (ver 10.0.9)](https://kicad.org/download/windows/) ~Schematic capture and PCB layout
     * [LTspice (ver 26.2.1)](https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html) ~Circuit simulation
     * [Arduino IDE (ver 2.3.11)](https://www.arduino.cc/en/software) ~IDE for Arduino control boards
     * [Putty (ver 0.85)](https://putty.software/) ~Communication tool
