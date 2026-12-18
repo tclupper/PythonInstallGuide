@@ -1,6 +1,6 @@
 # Installation instructions for a Python environment on a Microsoft Windows-based computer
 
-## Rev 12/15/2026 
+## Rev 12/17/2026 
 <br>
 
 ### NOTE: The official URL for this guide is:  https://github.com/tclupper/PythonInstallGuide 
@@ -19,7 +19,7 @@ You will need the following 4 software titles. I recommend installing them in th
 NOTE: However, with the proper extensions installed, you can use VScode to edit Jupyter notebooks, Latex documents, CSS/HTML/Flask apps, as well as Python programs that use tkinter UI.
 
 ## Just as an FYI, Here is a list of other free software that I recommend
-* For Visual Basic and C# applications, I use [Visual Studio Community 2026 (ver 18.13.1)](https://visualstudio.microsoft.com/vs/community)
+* For Visual Basic and C# applications, I use [Visual Studio Community 2026 (ver 18.13.2)](https://visualstudio.microsoft.com/vs/community)
 
 * Office suite
 
@@ -27,7 +27,7 @@ NOTE: However, with the proper extensions installed, you can use VScode to edit 
 * Latex document editor
     * [Texworks/MikTex (ver 0.6.10/ver 25.12)](https://miktex.org/download)
 * Reference material manager
-    * [Zotero (ver 10.0.10)](https://www.zotero.org/download/)
+    * [Zotero (ver 10.0.11)](https://www.zotero.org/download/)
 * Sound recorder/editor
     * [Audacity (ver 4.0.2)](https://www.audacityteam.org)
 * Image viewing, creating and editing
